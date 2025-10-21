@@ -1,0 +1,7 @@
+backend/.env
+venv
+backend/qdrant_db
+frontend/node_modules
+backend/__pycache__
+
+
